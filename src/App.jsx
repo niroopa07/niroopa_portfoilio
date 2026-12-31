@@ -22,7 +22,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="min-h-screen flex flex-col bg-bg-main dark:bg-[#0B1422] text-ink-primary dark:text-slate-100 transition-colors duration-200">
           <Navbar
             onOpenChat={() => setChatOpen(true)}

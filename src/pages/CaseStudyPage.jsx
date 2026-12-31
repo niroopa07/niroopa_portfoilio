@@ -127,19 +127,37 @@ export default function CaseStudyPage() {
           </div>
         </section>
 
-        {/* Key Features */}
-        <section className="rounded-2xl bg-white dark:bg-slate-900 border border-line dark:border-slate-700 p-6 sm:p-8 space-y-4">
-          <h3 className="font-heading text-xl font-bold text-navy dark:text-white">
-            Core Experience Features
-          </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {project.keyFeatures.map((feat) => (
-              <div key={feat} className="flex items-start gap-2.5 text-sm text-ink-primary dark:text-slate-200">
-                <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                <span>{feat}</span>
-              </div>
-            ))}
+        {/* Key Features & Contributions */}
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="rounded-2xl bg-white dark:bg-slate-900 border border-line dark:border-slate-700 p-6 sm:p-8 space-y-4">
+            <h3 className="font-heading text-xl font-bold text-navy dark:text-white">
+              Key Features
+            </h3>
+            <div className="space-y-3">
+              {project.keyFeatures.map((feat) => (
+                <div key={feat} className="flex items-start gap-2.5 text-sm text-ink-primary dark:text-slate-200">
+                  <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-0.5" />
+                  <span>{feat}</span>
+                </div>
+              ))}
+            </div>
           </div>
+
+          {project.contributions && (
+            <div className="rounded-2xl bg-white dark:bg-slate-900 border border-line dark:border-slate-700 p-6 sm:p-8 space-y-4">
+              <h3 className="font-heading text-xl font-bold text-navy dark:text-white">
+                My Contribution
+              </h3>
+              <div className="space-y-3">
+                {project.contributions.map((item) => (
+                  <div key={item} className="flex items-start gap-2.5 text-sm text-ink-primary dark:text-slate-200">
+                    <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-0.5" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
         {/* 3. Target Audience */}

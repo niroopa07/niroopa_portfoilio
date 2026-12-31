@@ -5,22 +5,14 @@ import {
   LayoutGrid,
   Layers,
   Search,
-  Users,
   GitBranch,
-  Component,
-  Type,
   Palette,
-  AlignJustify,
-  MonitorSmartphone,
   Code2,
   Paintbrush,
   Braces,
-  Atom,
   Terminal,
-  BrainCircuit,
-  Network,
+  Database,
   Sparkles,
-  Cpu,
   PenTool,
   Film,
 } from 'lucide-react';
@@ -31,22 +23,14 @@ const ICON_MAP = {
   LayoutGrid,
   Layers,
   Search,
-  Users,
   GitBranch,
-  Component,
-  Type,
   Palette,
-  AlignJustify,
-  MonitorSmartphone,
   Code2,
   Paintbrush,
   Braces,
-  Atom,
   Terminal,
-  BrainCircuit,
-  Network,
+  Database,
   Sparkles,
-  Cpu,
   PenTool,
   Film,
 };
@@ -78,7 +62,7 @@ export default function SkillsSection() {
               Skills &amp; Expertise
             </h2>
             <p className="mt-3 text-ink-secondary dark:text-slate-300 text-sm sm:text-base">
-              A structured toolkit spanning user experience design, frontend engineering, AI/ML fundamentals, and creative media.
+              Combining user-centered interface design, technical learning, and creative video storytelling.
             </p>
           </motion.div>
 
@@ -113,7 +97,7 @@ export default function SkillsSection() {
         </div>
 
         {/* Category Blocks */}
-        <div className="space-y-10">
+        <div className="space-y-8">
           {visibleCategories.map((category) => (
             <motion.div
               key={category.id}
@@ -137,22 +121,39 @@ export default function SkillsSection() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
-                {category.skills.map((skill) => {
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {category.skills.map((skill, idx) => {
                   const Icon = ICON_MAP[skill.icon] || Sparkles;
                   return (
                     <motion.div
                       key={skill.name}
+                      initial={{ opacity: 0, y: 10 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.35, delay: idx * 0.04 }}
                       whileHover={{ y: -3 }}
-                      transition={{ duration: 0.2 }}
-                      className="group flex items-center gap-3 p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-line dark:border-slate-700 hover:border-accent/60 hover:shadow-soft transition-all"
+                      className="group p-4 rounded-xl bg-white dark:bg-slate-900 border border-line dark:border-slate-700 hover:border-accent/60 hover:shadow-soft transition-all space-y-3"
                     >
-                      <div className="w-9 h-9 rounded-lg bg-accent-light dark:bg-navy flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors shrink-0">
-                        <Icon className="w-4 h-4" />
+                      <div className="flex items-center justify-between gap-3">
+                        <div className="flex items-center gap-3">
+                          <div className="w-10 h-10 rounded-lg bg-accent-light dark:bg-navy flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors shrink-0">
+                            <Icon className="w-4 h-4" />
+                          </div>
+                          <div>
+                            <p className="text-sm font-semibold text-ink-primary dark:text-slate-100 leading-snug">
+                              {skill.name}
+                            </p>
+                            <p className="text-[11px] text-ink-secondary dark:text-slate-400">
+                              {skill.tag}
+                            </p>
+                          </div>
+                        </div>
                       </div>
-                      <span className="text-xs sm:text-sm font-medium text-ink-primary dark:text-slate-200 leading-snug">
-                        {skill.name}
-                      </span>
+
+                      {/* Subtle visual accent bar without fake percentages */}
+                      <div className="h-1 w-full rounded-full bg-bg-secondary dark:bg-slate-800 overflow-hidden">
+                        <div className="h-full w-1/3 group-hover:w-full bg-gradient-to-r from-accent to-navy dark:to-blue-400 rounded-full transition-all duration-500 ease-out" />
+                      </div>
                     </motion.div>
                   );
                 })}

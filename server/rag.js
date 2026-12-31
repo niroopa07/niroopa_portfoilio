@@ -32,26 +32,26 @@ export const KNOWLEDGE_CHUNKS = [
   {
     id: 'skills-uiux',
     title: 'UI/UX Design Skills',
-    keywords: ['skill', 'skills', 'technical', 'ui', 'ux', 'design', 'figma', 'wireframing', 'prototyping', 'research', 'persona', 'flow', 'typography', 'color', 'colour', 'auto layout', 'responsive'],
+    keywords: ['skill', 'skills', 'technical', 'ui', 'ux', 'design', 'figma', 'wireframing', 'prototyping', 'research', 'visual', 'flow'],
     content:
-      'UI/UX Design skills: Figma, Wireframing, Prototyping, User Research, User Personas, User Flows, Design Systems, Typography, Colour Theory, Auto Layout, and Responsive Design.',
+      'UI/UX Design skills: Figma, Wireframing, Prototyping, User Research, Visual Design, and User Flows.',
     action: { label: 'Explore Skills', type: 'section', target: 'skills' },
   },
   {
     id: 'skills-tech',
-    title: 'Development, AI/ML & Creative Skills',
-    keywords: ['skill', 'skills', 'technical', 'development', 'frontend', 'html', 'css', 'javascript', 'react', 'python', 'ai', 'machine learning', 'generative', 'canva', 'capcut'],
+    title: 'Development, Technical Learning & Creative Tools',
+    keywords: ['skill', 'skills', 'technical', 'development', 'frontend', 'html', 'css', 'javascript', 'python', 'sql', 'canva', 'capcut', 'ai', 'tools'],
     content:
-      'Development skills: HTML, CSS, JavaScript, React JS. AI & Machine Learning skills: Python, Artificial Intelligence fundamentals, Machine Learning fundamentals, Generative AI, AI tools and experimentation. Creative Tools: Canva, CapCut.',
+      'Development & Technical Learning skills: HTML, CSS, JavaScript, Python, SQL. Creative Tools: Canva, CapCut, and AI-powered design tools.',
     action: { label: 'Explore Skills', type: 'section', target: 'skills' },
   },
   {
-    id: 'project-habitbuddy',
-    title: 'Project 01: HabitBuddy – Grow Habits, Nurture Life',
-    keywords: ['habitbuddy', 'habit', 'buddy', 'companion', 'gamified', 'mobile', 'project', 'case study', 'streak'],
+    id: 'project-habify',
+    title: 'Project 01: Habify',
+    keywords: ['habify', 'habit', 'companion', 'gamified', 'mobile', 'project', 'case study', 'streak', 'reward'],
     content:
-      'HabitBuddy – Grow Habits, Nurture Life is a UI/UX Design Mobile Application concept. Problem: Users often forget to track habits, struggle with consistency, and lose motivation after missing daily goals. Solution: A user-friendly habit-tracking experience with a personalized virtual companion called Buddy that encourages users without guilt or pressure. Key features: personalized virtual companion, habit creation and tracking, daily progress tracking, streaks and milestones, rewards and gamification, flexible reminders, encouragement after missed habits, and a growth/progression system.',
-    action: { label: 'Open HabitBuddy Case Study', type: 'route', target: '/projects/habitbuddy' },
+      'Habify is a UI/UX Design Mobile Application concept designed to help users develop positive daily habits and maintain consistency. It introduces a personalized virtual companion, daily habit tracking, progress monitoring and streaks, gamification and reward system, personalized reminders, and an encouraging experience without guilt when users miss a habit. Niroopa contributed user interface design, UX research and problem identification, user flow and information architecture, wireframing and high-fidelity screen design, visual design and interaction planning, and Figma prototyping.',
+    action: { label: 'Open Habify Case Study', type: 'route', target: '/projects/habify' },
   },
   {
     id: 'project-nest',
@@ -62,35 +62,27 @@ export const KNOWLEDGE_CHUNKS = [
     action: { label: 'Open NEST Case Study', type: 'route', target: '/projects/nest-website-design' },
   },
   {
-    id: 'project-bit-campus',
-    title: 'Project 03: BIT Campus Navigation',
-    keywords: ['bit', 'campus', 'navigation', 'map', 'hostel', 'library', 'food', 'sports', 'academic', 'project'],
-    content:
-      'BIT Campus Navigation is a UI/UX Navigation System concept designed to help students and visitors find important college facilities: Academic blocks, Hostels, Food facilities, Library, Sports facilities, and Administrative areas. It showcases information architecture, navigation categories, and wireframe exploration.',
-    action: { label: 'Open BIT Campus Nav Case Study', type: 'route', target: '/projects/bit-campus-navigation' },
-  },
-  {
     id: 'project-refill-kiosk',
-    title: 'Project 04: Refill Kiosk Interface',
+    title: 'Project 03: Refill Kiosk Interface',
     keywords: ['refill', 'kiosk', 'shampoo', 'soap', 'body wash', 'oil', 'touch', 'voice', 'button', 'qr', 'upi', 'payment', 'project'],
     content:
       'Refill Kiosk Interface is an interactive UI/UX Kiosk concept for products such as shampoo, soap, body wash, and oil. It includes touch-based interaction, button-based interaction, a voice interaction concept, and a QR and UPI payment flow.',
     action: { label: 'Open Refill Kiosk Case Study', type: 'route', target: '/projects/refill-kiosk-interface' },
   },
   {
-    id: 'project-music-event',
-    title: 'Project 05: Music Event Booking Application',
-    keywords: ['music', 'event', 'booking', 'concert', 'ticket', 'artist', 'mobile', 'project'],
+    id: 'project-capcut',
+    title: 'Project 04: CapCut Video Editing',
+    keywords: ['capcut', 'video', 'editing', 'coffee', 'transitions', 'music', 'creative', 'media', 'storytelling', 'project'],
     content:
-      'Music Event Booking Application is a UI/UX Mobile Application concept focused on discovering events, exploring artists, and booking tickets through a simple user experience.',
-    action: { label: 'Open Music Event Case Study', type: 'route', target: '/projects/music-event-booking' },
+      'CapCut Video Editing (Creative Media | Video Editing) showcases Niroopa’s practical video editing exploration in CapCut, including her first coffee-themed video edit. She experimented with creative transitions, visual effects, timing, music synchronization, and visual storytelling.',
+    action: { label: 'Open CapCut Showcase Details', type: 'route', target: '/projects/capcut-video-editing' },
   },
   {
     id: 'projects-overview',
-    title: 'All UI/UX Projects Overview',
+    title: 'All Projects & Creative Media Overview',
     keywords: ['projects', 'portfolio', 'work', 'case studies', 'list', 'explore'],
     content:
-      'Niroopa K has 5 featured UI/UX Design projects: 1) HabitBuddy – Grow Habits, Nurture Life (Mobile App), 2) NEST Website Design (Web Design), 3) BIT Campus Navigation (Navigation System), 4) Refill Kiosk Interface (Interactive Kiosk), and 5) Music Event Booking Application (Mobile App).',
+      'Niroopa K’s portfolio features: 1) Habify (UI/UX Design | Mobile Application), 2) NEST Website Design (UI/UX Design | Web Design), 3) Refill Kiosk Interface (UI/UX Design | Interactive Kiosk), and 4) CapCut Video Editing (Creative Media | Video Editing, including her first coffee-themed video edit).',
     action: { label: 'View All Projects', type: 'section', target: 'projects' },
   },
   {
@@ -133,12 +125,10 @@ export function retrieveContext(query, topK = 3) {
       }
     }
 
-    // Boost exact project/section matches
-    if (query.toLowerCase().includes('habitbuddy') && chunk.id === 'project-habitbuddy') score += 8;
+    if (query.toLowerCase().includes('habify') && chunk.id === 'project-habify') score += 8;
     if (query.toLowerCase().includes('nest') && chunk.id === 'project-nest') score += 8;
-    if (query.toLowerCase().includes('campus') && chunk.id === 'project-bit-campus') score += 8;
     if (query.toLowerCase().includes('kiosk') && chunk.id === 'project-refill-kiosk') score += 8;
-    if (query.toLowerCase().includes('music') && chunk.id === 'project-music-event') score += 8;
+    if ((query.toLowerCase().includes('capcut') || query.toLowerCase().includes('coffee')) && chunk.id === 'project-capcut') score += 8;
     if (query.toLowerCase().includes('resume') && chunk.id === 'contact-resume') score += 6;
 
     return { chunk, score };
@@ -152,7 +142,6 @@ export function retrieveContext(query, topK = 3) {
 export function buildGroundedFallbackReply(query, retrievedChunks) {
   const q = query.toLowerCase();
 
-  // Check for unavailable / out-of-scope personal data
   const unavailableSignals = ['gpa', 'cgpa', 'marks', 'grade', 'phone', 'mobile number', 'address', 'salary', 'age', 'award', 'certificate'];
   if (unavailableSignals.some((sig) => q.includes(sig))) {
     return {
@@ -165,7 +154,7 @@ export function buildGroundedFallbackReply(query, retrievedChunks) {
   if (!retrievedChunks || retrievedChunks.length === 0) {
     return {
       reply:
-        "I don't have verified information on that specific topic yet. I can help you explore Niroopa's background, UI/UX projects (HabitBuddy, NEST, BIT Campus Navigation, Refill Kiosk, Music Event App), technical skills, Design Series experience, education at BIT, or contact & resume links!",
+        "I don't have verified information on that specific topic yet. I can help you explore Niroopa's background, UI/UX projects (Habify, NEST Website Design, Refill Kiosk Interface), CapCut Video Editing, skills, Design Series experience, education at BIT, or contact & resume links!",
       actions: [
         { label: 'Explore Projects', type: 'section', target: 'projects' },
         { label: 'View Skills', type: 'section', target: 'skills' },
@@ -173,7 +162,6 @@ export function buildGroundedFallbackReply(query, retrievedChunks) {
     };
   }
 
-  // Synthesize a concise, natural response from top retrieved chunks
   const primary = retrievedChunks[0];
   const secondary = retrievedChunks[1];
 
@@ -201,7 +189,6 @@ export async function generatePortfolioReply({ message, history = [] }) {
   const provider = (process.env.LLM_PROVIDER || 'openai').toLowerCase();
   const model = process.env.LLM_MODEL || (provider === 'gemini' ? 'gemini-3.5-flash-lite' : 'gpt-4o-mini');
 
-  // If no LLM API key is configured, return the strictly grounded RAG response
   if (!apiKey) {
     return {
       ...buildGroundedFallbackReply(message, retrieved),
@@ -213,7 +200,7 @@ export async function generatePortfolioReply({ message, history = [] }) {
   const systemPrompt = `You are "NIROOPA AI – Personal Portfolio Assistant" on Niroopa K's portfolio website.
 Answer concisely, warmly, and professionally using ONLY the verified portfolio context provided below.
 CRITICAL RULES:
-1. NEVER invent qualifications, employment dates, awards, certifications, GPA, metrics, or project outcomes.
+1. NEVER invent qualifications, employment dates, awards, certifications, GPA, metrics, or live app links.
 2. If the user asks for information not present in the context, politely state that you do not have that information.
 3. Recommend relevant projects or portfolio sections when helpful.
 

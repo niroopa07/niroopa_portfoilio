@@ -15,7 +15,7 @@ const SUGGESTED_QUESTIONS = [
   'Tell me about Niroopa.',
   'Explore her UI/UX projects.',
   'What are her technical skills?',
-  'Tell me about HabitBuddy.',
+  'Tell me about Habify.',
   'What is her educational background?',
   'Show me her professional experience.',
   'How can I contact her?',

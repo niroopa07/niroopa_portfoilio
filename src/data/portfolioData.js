@@ -35,58 +35,43 @@ export const PERSONAL_INFO = {
     instagram: 'https://instagram.com/', // Editable placeholder — replace with verified Instagram
     instagramIsPlaceholder: true,
   },
-  resumeUrl: '/Niroopa-K-Resume.pdf', // Place your PDF in public/Niroopa-K-Resume.pdf or use built-in verified generator
+  resumeUrl: '/Niroopa-K-Resume.pdf',
 };
 
 export const SKILL_CATEGORIES = [
   {
     id: 'uiux',
     title: 'UI/UX Design',
-    subtitle: 'User-centered interface architecture & visual systems',
+    subtitle: 'User-centered interface architecture, research & visual systems',
     skills: [
-      { name: 'Figma', icon: 'Figma' },
-      { name: 'Wireframing', icon: 'LayoutGrid' },
-      { name: 'Prototyping', icon: 'Layers' },
-      { name: 'User Research', icon: 'Search' },
-      { name: 'User Personas', icon: 'Users' },
-      { name: 'User Flows', icon: 'GitBranch' },
-      { name: 'Design Systems', icon: 'Component' },
-      { name: 'Typography', icon: 'Type' },
-      { name: 'Colour Theory', icon: 'Palette' },
-      { name: 'Auto Layout', icon: 'AlignJustify' },
-      { name: 'Responsive Design', icon: 'MonitorSmartphone' },
+      { name: 'Figma', icon: 'Figma', tag: 'Interface & Systems' },
+      { name: 'Wireframing', icon: 'LayoutGrid', tag: 'Low-Fi Structure' },
+      { name: 'Prototyping', icon: 'Layers', tag: 'Interactive Flows' },
+      { name: 'User Research', icon: 'Search', tag: 'Problem Discovery' },
+      { name: 'Visual Design', icon: 'Palette', tag: 'Typography & Color' },
+      { name: 'User Flows', icon: 'GitBranch', tag: 'Journey Mapping' },
     ],
   },
   {
     id: 'dev',
-    title: 'Development',
-    subtitle: 'Translating interface designs into clean interactive web code',
+    title: 'Development & Technical Learning',
+    subtitle: 'Building foundational web and data programming skills',
     skills: [
-      { name: 'HTML', icon: 'Code2' },
-      { name: 'CSS', icon: 'Paintbrush' },
-      { name: 'JavaScript', icon: 'Braces' },
-      { name: 'React JS', icon: 'Atom' },
-    ],
-  },
-  {
-    id: 'aiml',
-    title: 'AI & Machine Learning',
-    subtitle: 'Exploring intelligent systems and emerging AI capabilities',
-    skills: [
-      { name: 'Python', icon: 'Terminal' },
-      { name: 'Artificial Intelligence fundamentals', icon: 'BrainCircuit' },
-      { name: 'Machine Learning fundamentals', icon: 'Network' },
-      { name: 'Generative AI', icon: 'Sparkles' },
-      { name: 'AI tools and experimentation', icon: 'Cpu' },
+      { name: 'HTML', icon: 'Code2', tag: 'Semantic Markup' },
+      { name: 'CSS', icon: 'Paintbrush', tag: 'Responsive Styling' },
+      { name: 'JavaScript', icon: 'Braces', tag: 'Web Interactivity' },
+      { name: 'Python', icon: 'Terminal', tag: 'AI/ML & Scripting' },
+      { name: 'SQL', icon: 'Database', tag: 'Structured Queries' },
     ],
   },
   {
     id: 'creative',
     title: 'Creative Tools',
-    subtitle: 'Visual communication, presentations, and motion editing',
+    subtitle: 'Visual storytelling, video editing & AI-assisted workflows',
     skills: [
-      { name: 'Canva', icon: 'PenTool' },
-      { name: 'CapCut', icon: 'Film' },
+      { name: 'Canva', icon: 'PenTool', tag: 'Visual Layouts' },
+      { name: 'CapCut', icon: 'Film', tag: 'Video & Transitions' },
+      { name: 'AI-powered design tools', icon: 'Sparkles', tag: 'Creative Exploration' },
     ],
   },
 ];
@@ -162,86 +147,131 @@ export const ACHIEVEMENTS = [
   },
 ];
 
+export const CAPCUT_VIDEOS = [
+  {
+    id: 'coffee-edit',
+    title: 'Coffee-Themed Video Edit (First Edit)',
+    category: 'Creative Media | Video Editing',
+    duration: 'Short-Form Edit',
+    description:
+      'My first coffee-themed video edit created in CapCut—exploring warm visual pacing, creative transitions, beat-matched music synchronization, and cohesive storytelling.',
+    techniques: ['Creative Transitions', 'Music Synchronization', 'Visual Pacing', 'Color & Mood'],
+    videoSrc: '', // Place your uploaded file in public/videos/coffee-edit.mp4 and set '/videos/coffee-edit.mp4'
+    isFeatured: true,
+  },
+  {
+    id: 'sample-edit-2',
+    title: 'Visual Storytelling & Transition Study',
+    category: 'Creative Media | Video Editing',
+    duration: 'Editable Sample Slot',
+    description:
+      'Dedicated gallery slot for additional CapCut edits showcasing timing, visual effects, and clean scene transitions as new videos are uploaded.',
+    techniques: ['Timing & Rhythm', 'Visual Effects', 'Scene Cuts'],
+    videoSrc: '', // Set '/videos/sample-2.mp4' when uploaded
+    isPlaceholder: true,
+  },
+  {
+    id: 'sample-edit-3',
+    title: 'Motion & Audio Sync Exploration',
+    category: 'Creative Media | Video Editing',
+    duration: 'Editable Sample Slot',
+    description:
+      'Dedicated gallery slot for upcoming CapCut video presentations, rhythmic cuts, and creative storytelling experiments.',
+    techniques: ['Audio Sync', 'Motion Framing', 'Video Presentation'],
+    videoSrc: '', // Set '/videos/sample-3.mp4' when uploaded
+    isPlaceholder: true,
+  },
+];
+
 export const PROJECTS = [
   {
     id: '01',
-    slug: 'habitbuddy',
-    title: 'HabitBuddy – Grow Habits, Nurture Life',
-    shortTitle: 'HabitBuddy',
+    slug: 'habify',
+    title: 'Habify',
+    shortTitle: 'Habify',
     category: 'UI/UX Design | Mobile Application',
-    tagline: 'A gamified habit-tracking mobile app with a supportive virtual companion.',
+    filterGroup: 'UI/UX Design',
+    isFeatured: true,
+    statusLabel: 'UI/UX Design Concept',
+    tagline: 'A gamified habit-tracking mobile app concept with an encouraging virtual companion.',
     shortDescription:
-      'A gamified habit-tracking mobile application designed to help users build consistent habits through personalized experiences, reminders, rewards and positive reinforcement.',
-    tools: ['Figma', 'Wireframing', 'Prototyping', 'User Flows', 'Design System'],
+      'Habify is a gamified habit-tracking mobile application concept designed to help users develop positive daily habits and maintain consistency through a virtual companion, personalized experiences, progress tracking, rewards and encouraging interactions.',
+    tools: ['Figma', 'Wireframing', 'Prototyping', 'User Research', 'Visual Design', 'User Flows'],
     keyFeatures: [
-      'Personalized virtual companion (Buddy)',
-      'Habit creation and tracking',
-      'Daily progress tracking',
-      'Streaks and milestones',
-      'Rewards and gamification',
-      'Flexible reminders',
-      'Encouragement after missed habits',
-      'Growth and progression system',
+      'Personalized virtual companion',
+      'Daily habit tracking',
+      'Progress monitoring and streaks',
+      'Gamification and reward system',
+      'Personalized reminders',
+      'Encouraging experience without guilt when users miss a habit',
+      'User-friendly mobile interface',
+    ],
+    contributions: [
+      'User interface design',
+      'UX research and problem identification',
+      'User flow and information architecture',
+      'Wireframing and high-fidelity screen design',
+      'Visual design and interaction planning',
+      'Figma prototyping',
     ],
     caseStudy: {
       overview:
-        'HabitBuddy is a mobile UI/UX design concept created to make daily habit building approachable, motivating, and emotionally supportive. Instead of punishing users for missed days, the experience centers around a personalized virtual companion named Buddy that grows alongside the user.',
+        'Habify is a UI/UX design concept for a gamified habit-tracking mobile application built to make daily habit formation approachable and sustainable. By pairing routine tracking with an encouraging virtual companion, Habify transforms consistency into a supportive, rewarding experience.',
       problemStatement:
-        'Users often forget to track habits, struggle with consistency, and lose motivation after missing their daily goals—leading to guilt and app abandonment.',
+        'Users often forget to track daily habits, struggle to stay consistent over time, and feel discouraged or guilty after missing a day—causing them to abandon traditional habit trackers.',
       solution:
-        'A user-friendly habit-tracking experience with a personalized virtual companion called Buddy, encouraging users to build habits without guilt or pressure through gentle reminders, streaks, rewards, and positive reinforcement.',
+        'A user-friendly mobile interface centered around a personalized virtual companion, flexible reminders, streak and progress monitoring, gamified rewards, and guilt-free encouragement when a habit is missed.',
       targetAudience:
-        'Students, young professionals, and individuals looking to build sustainable daily routines without rigid or stressful productivity trackers.',
+        'Students and everyday individuals looking to build positive daily routines with gentle accountability and motivating visual feedback.',
       researchAndObservations:
-        '[Editable Placeholder: Add your primary user interview notes, survey findings, and competitor observations here. Key design observation addressed: strict streak-breaking mechanics often discourage users after a single missed day.]',
+        '[Editable Placeholder: Add your UX research notes, problem identification findings, and user observations here.]',
       personas: [
         {
-          name: '[Editable Persona 01 — e.g., College Student]',
-          role: 'B.E. Student balancing academics & personal wellness',
-          goal: 'Build consistent study, hydration, and sleep habits without feeling overwhelmed.',
-          painPoint: 'Forgets daily check-ins during busy weeks and feels demotivated when streaks reset.',
+          name: '[Editable Persona 01 — Student Learner]',
+          role: 'Undergraduate balancing classes, study goals, and wellness routines',
+          goal: 'Build consistent daily habits with personalized reminders and encouraging feedback.',
+          painPoint: 'Harsh streak resets in typical trackers create guilt and drop-off.',
         },
         {
-          name: '[Editable Persona 02 — e.g., Aspiring Professional]',
-          role: 'Early-career learner building daily skill-practice routines',
-          goal: 'Stay accountable with flexible reminders and rewarding visual progress.',
-          painPoint: 'Generic checklist apps feel robotic and fail to sustain long-term engagement.',
+          name: '[Editable Persona 02 — Routine Builder]',
+          role: 'Young adult building morning and focus habits',
+          goal: 'Track daily progress visually and feel rewarded for small wins.',
+          painPoint: 'Complex productivity apps feel overwhelming for quick daily check-ins.',
         },
       ],
       userJourney: [
-        { stage: 'Onboarding', action: 'Selects goals & customizes virtual companion Buddy', emotion: 'Curious & Welcomed' },
-        { stage: 'Setup', action: 'Creates habits with flexible reminder windows', emotion: 'In Control' },
-        { stage: 'Daily Check-in', action: 'Logs habit completion & sees Buddy react positively', emotion: 'Rewarded' },
-        { stage: 'Missed Day Recovery', action: 'Receives gentle encouragement from Buddy instead of penalty', emotion: 'Supported' },
-        { stage: 'Milestone', action: 'Unlocks growth & progression rewards for consistency', emotion: 'Motivated' },
+        { stage: 'Onboarding', action: 'Meets & personalizes virtual companion', emotion: 'Welcomed' },
+        { stage: 'Habit Setup', action: 'Selects daily habits & personalized reminders', emotion: 'Clear' },
+        { stage: 'Daily Check-in', action: 'Logs habits & sees progress/streaks update', emotion: 'Motivated' },
+        { stage: 'Missed Day', action: 'Receives guilt-free encouragement to resume', emotion: 'Supported' },
+        { stage: 'Rewards', action: 'Unlocks gamified milestones & companion growth', emotion: 'Rewarded' },
       ],
       informationArchitecture: [
-        'Home Dashboard (Today’s Habits + Buddy Companion Status)',
-        'Habit Creation & Flexible Reminder Setup',
-        'Progress & Streaks Overview',
-        'Buddy Growth & Rewards Space',
-        'Profile & Preferences',
+        'Home Dashboard (Virtual Companion + Today’s Habits)',
+        'Habit Creation & Personalized Reminders',
+        'Progress Monitoring & Streaks',
+        'Rewards & Gamification Space',
+        'Profile & Companion Preferences',
       ],
       userFlow: [
-        'Launch App',
-        'Personalize Buddy',
-        'Add Daily Habit & Reminder',
+        'Launch Habify',
+        'Personalize Companion',
+        'Set Daily Habits & Reminders',
         'Complete Check-in',
-        'Earn Reward / Nurture Buddy',
-        'Track Milestones',
+        'Earn Rewards / Track Streaks',
       ],
       wireframesNote:
-        '[Editable Placeholder: Upload or embed your HabitBuddy low-fidelity wireframe sketches and Figma wireframe frames here.]',
+        '[Editable Placeholder: Embed your Habify low-fidelity wireframes and layout explorations from Figma here.]',
       highFidelityNote:
-        '[Editable Placeholder: Showcase final high-fidelity mobile screens—Onboarding, Home with Buddy, Habit Setup, Streak Milestones, and Missed-Day Encouragement.]',
+        '[Editable Placeholder: Showcase final Habify high-fidelity mobile screens—Home, Companion Encouragement, Habit Setup, and Progress Streaks.]',
       prototypingNote:
-        'Interactive Figma prototype connecting onboarding, daily habit check-in toggles, companion state feedback, and milestone reward views.',
+        'Interactive Figma prototype demonstrating mobile navigation, daily habit check-in states, companion feedback, and reward progression.',
       testingAndImprovements:
-        '[Editable Placeholder: Document usability testing sessions, participant feedback, and UI refinements made after testing—no fabricated metrics.]',
+        '[Editable Placeholder: Document usability observations and screen refinements made during Figma reviews—no fabricated metrics.]',
       keyLearnings: [
-        'Positive reinforcement and empathetic copywriting significantly shape how users feel about missed routines.',
-        'Balancing gamification with clean visual hierarchy prevents clutter on daily tracking screens.',
-        'Flexible reminder controls are essential for real-world student schedules.',
+        'Guilt-free messaging and supportive companion interactions help keep habit-building approachable.',
+        'Clear visual hierarchy on daily check-in screens reduces friction for everyday use.',
+        'Structured user flows and wireframing early in Figma streamline high-fidelity visual design.',
       ],
     },
   },
@@ -251,15 +281,22 @@ export const PROJECTS = [
     title: 'NEST Website Design',
     shortTitle: 'NEST Platform',
     category: 'UI/UX Design | Web Design',
+    filterGroup: 'UI/UX Design',
+    statusLabel: 'UI/UX Web Exploration',
     tagline: 'Streamlining the learning-to-placement journey through clear web hierarchy.',
     shortDescription:
       'A website design exploration focused on improving the presentation of the NEST platform and its learning and placement journey: Apply → Learn → Practice → Get Placed.',
-    tools: ['Figma', 'Web Design', 'Information Architecture', 'Visual Hierarchy'],
+    tools: ['Figma', 'Web Design', 'Visual Design', 'User Flows'],
     keyFeatures: [
       'Structured 4-stage journey: Apply → Learn → Practice → Get Placed',
       'Improved visual hierarchy and scannable sections',
       'Clearer navigation architecture for prospective learners',
       'Focused call-to-action placement across the landing experience',
+    ],
+    contributions: [
+      'Web interface redesign exploration',
+      'Visual hierarchy and layout structuring',
+      'Navigation flow refinement',
     ],
     caseStudy: {
       overview:
@@ -271,7 +308,7 @@ export const PROJECTS = [
       targetAudience:
         'Students and aspiring technology professionals evaluating structured learning and placement programs.',
       researchAndObservations:
-        '[Editable Placeholder: Add heuristic evaluation notes of the existing experience, content audit observations, and reference benchmarks.]',
+        '[Editable Placeholder: Add heuristic evaluation notes and content audit observations.]',
       personas: [
         {
           name: '[Editable Persona — Prospective Applicant]',
@@ -309,90 +346,27 @@ export const PROJECTS = [
   },
   {
     id: '03',
-    slug: 'bit-campus-navigation',
-    title: 'BIT Campus Navigation',
-    shortTitle: 'BIT Campus Nav',
-    category: 'UI/UX Design | Navigation System',
-    tagline: 'Helping students and visitors navigate Bannari Amman Institute of Technology effortlessly.',
-    shortDescription:
-      'A campus navigation concept designed to help students and visitors find important college facilities including academic blocks, hostels, food facilities, library, sports, and administrative areas.',
-    tools: ['Figma', 'Information Architecture', 'Wireframing', 'User Research'],
-    keyFeatures: [
-      'Categorized directory: Academic blocks, Hostels, Food facilities, Library, Sports, Administrative areas',
-      'Quick-access facility search & filtering',
-      'Structured information architecture for first-time visitors',
-      'Wireframe exploration focused on clarity in high-stress or time-sensitive moments',
-    ],
-    caseStudy: {
-      overview:
-        'BIT Campus Navigation is a UX and information architecture concept built around the real-world experience of navigating a large college campus—helping new students, guests, and visitors locate essential campus spaces quickly.',
-      problemStatement:
-        'New students and campus visitors often struggle to locate specific academic blocks, administrative offices, hostels, library zones, or food facilities without repeatedly asking for directions.',
-      solution:
-        'A structured, category-driven campus navigation interface organizing key campus destinations into intuitive groups with clear visual landmarks and wireframe-tested flows.',
-      targetAudience:
-        'First-year students, visiting parents, event participants, and faculty/guests at Bannari Amman Institute of Technology.',
-      researchAndObservations:
-        '[Editable Placeholder: Add campus observation notes, common wayfinding pain points, and informal student feedback.]',
-      personas: [
-        {
-          name: '[Editable Persona 01 — First-Year Student]',
-          role: 'Newly admitted engineering student',
-          goal: 'Find classrooms, labs, library, and food courts on time between lectures.',
-          painPoint: 'Unfamiliar with block names and shortcuts across the campus.',
-        },
-        {
-          name: '[Editable Persona 02 — Campus Visitor]',
-          role: 'Guest attending an event or administrative visit',
-          goal: 'Locate administrative offices and event venues directly from the main entrance.',
-          painPoint: 'Static signage is easy to miss and lacks step-by-step orientation.',
-        },
-      ],
-      userJourney: [
-        { stage: 'Arrival', action: 'Opens campus navigation & picks current location/category', emotion: 'Orienting' },
-        { stage: 'Search', action: 'Selects Academic Block, Hostel, Food, Library, Sports, or Admin', emotion: 'Focused' },
-        { stage: 'Navigate', action: 'Follows clear directional cues & landmarks', emotion: 'Assured' },
-      ],
-      informationArchitecture: [
-        'Home / Quick Search & Category Grid',
-        'Academic Blocks',
-        'Hostels',
-        'Food Facilities',
-        'Library',
-        'Sports Facilities',
-        'Administrative Areas',
-      ],
-      userFlow: ['Open Map / Directory', 'Choose Facility Category', 'Select Destination', 'View Route & Landmarks'],
-      wireframesNote:
-        '[Editable Placeholder: Embed low-fidelity wireframes showing category cards, search bar placement, and map-to-list views.]',
-      highFidelityNote:
-        '[Editable Placeholder: Add high-fidelity UI screens once visual polish is finalized.]',
-      prototypingNote:
-        'Wireframe-level flow connecting the 6 core campus facility categories to destination detail cards.',
-      testingAndImprovements:
-        '[Editable Placeholder: Document wayfinding walkthroughs and label clarity refinements.]',
-      keyLearnings: [
-        'Grouping destinations by user intent (Academic, Food, Admin, Sports) is faster than alphabetical lists.',
-        'Clear landmarks matter just as much as map geometry for pedestrian campus navigation.',
-      ],
-    },
-  },
-  {
-    id: '04',
     slug: 'refill-kiosk-interface',
     title: 'Refill Kiosk Interface',
     shortTitle: 'Refill Kiosk UI',
     category: 'UI/UX Design | Interactive Kiosk',
+    filterGroup: 'UI/UX Design',
+    statusLabel: 'UI/UX Kiosk Concept',
     tagline: 'Multi-modal refill station interface with touch, physical button, voice, and UPI flows.',
     shortDescription:
       'An interactive refill kiosk interface concept for everyday products such as shampoo, soap, body wash and oil, featuring touch, button, and voice interaction with QR & UPI payment.',
-    tools: ['Figma', 'Kiosk UI', 'Multi-modal UX', 'Payment Flow Design'],
+    tools: ['Figma', 'Visual Design', 'Prototyping', 'User Flows'],
     keyFeatures: [
       'Product selection for shampoo, soap, body wash, and oil',
       'Touch-based interaction for quick visual selection',
       'Physical button-based interaction support for accessibility',
       'Voice interaction concept for hands-free guidance',
       'Seamless QR and UPI payment flow before dispensing',
+    ],
+    contributions: [
+      'Multi-modal kiosk UI design',
+      'Touch, button, and voice interaction planning',
+      'QR & UPI payment flow structuring',
     ],
     caseStudy: {
       overview:
@@ -442,64 +416,71 @@ export const PROJECTS = [
     },
   },
   {
-    id: '05',
-    slug: 'music-event-booking',
-    title: 'Music Event Booking Application',
-    shortTitle: 'Music Event App',
-    category: 'UI/UX Design | Mobile Application',
-    tagline: 'Discover live music events, explore artists, and book tickets with minimal friction.',
+    id: '04',
+    slug: 'capcut-video-editing',
+    title: 'CapCut Video Editing',
+    shortTitle: 'CapCut Video Edits',
+    category: 'Creative Media | Video Editing',
+    filterGroup: 'Creative Media',
+    statusLabel: 'Creative Media Showcase',
+    tagline: 'Creative transitions, timing, music synchronization, and visual storytelling in CapCut.',
     shortDescription:
-      'A music event booking application concept focused on discovering events, exploring artists and booking tickets through a simple, intuitive user experience.',
-    tools: ['Figma', 'Mobile UI', 'Prototyping', 'User Flows'],
+      'Exploring video editing in CapCut through hands-on edits—including my first coffee-themed video edit—experimenting with creative transitions, visual effects, timing, music synchronization, and visual storytelling.',
+    tools: ['CapCut', 'Creative Transitions', 'Music Synchronization', 'Visual Storytelling'],
     keyFeatures: [
-      'Clean event discovery feed by date, genre, and location',
-      'Dedicated artist profiles & upcoming show listings',
-      'Simplified ticket tier selection & booking flow',
-      'Accessible digital ticket & confirmation experience',
+      'First coffee-themed video edit with warm mood & pacing',
+      'Creative transitions and visual effects experimentation',
+      'Beat-matched timing and music synchronization',
+      'Cohesive visual storytelling and presentation',
+    ],
+    contributions: [
+      'Video editing and sequencing in CapCut',
+      'Transition design and visual effects timing',
+      'Music synchronization and mood pacing',
     ],
     caseStudy: {
       overview:
-        'The Music Event Booking Application is a mobile UI/UX concept crafted to simplify how music lovers discover concerts, explore performing artists, and complete ticket bookings without cluttered checkout steps.',
+        'Alongside UI/UX design and technical learning, I have explored CapCut to develop practical video editing skills—focusing on how rhythm, transitions, audio sync, and framing work together to tell a compelling visual story.',
       problemStatement:
-        'Many event ticketing apps overwhelm users with pop-ups, fragmented artist info, and multi-page checkout friction.',
+        'Raw video clips often feel disconnected without intentional pacing, cohesive transitions, and audio-visual synchronization.',
       solution:
-        'A focused mobile experience with clean event discovery, rich artist detail views, and a streamlined ticket selection and booking flow.',
+        'Experimented with CapCut editing workflows—starting with my first coffee-themed video edit—to align visual cuts with music beats, craft smooth transitions, and elevate visual presentation.',
       targetAudience:
-        'Students, concertgoers, and live-music enthusiasts looking for quick event discovery and reliable booking.',
+        'Viewers who appreciate atmospheric short-form edits, creative visual storytelling, and clean rhythmic pacing.',
       researchAndObservations:
-        '[Editable Placeholder: Add notes on ticketing app pain points and user expectations during seat/tier selection.]',
+        'Focused on studying how timing, cut rhythm, and music synchronization influence viewer engagement in short-form visual edits.',
       personas: [
         {
-          name: '[Editable Persona — Live Music Fan]',
-          role: 'College student looking for weekend concerts',
-          goal: 'Discover nearby shows, check artist lineups, and book tickets quickly with friends.',
-          painPoint: 'Confusing ticket tiers and slow multi-step forms.',
+          name: 'Short-Form Visual Audience',
+          role: 'Viewers discovering creative edits',
+          goal: 'Experience smooth, engaging visual storytelling with cohesive audio and pacing.',
+          painPoint: 'Abrupt cuts and out-of-sync audio disrupt the viewing mood.',
         },
       ],
       userJourney: [
-        { stage: 'Discover', action: 'Browses curated music events & filters by interest', emotion: 'Excited' },
-        { stage: 'Explore', action: 'Views artist profile, venue details & schedule', emotion: 'Engaged' },
-        { stage: 'Book', action: 'Selects ticket tier & completes booking', emotion: 'Smooth' },
+        { stage: 'Clip Selection', action: 'Curates atmospheric shots (e.g., coffee pour & details)', emotion: 'Creative' },
+        { stage: 'Timing & Cuts', action: 'Aligns clip transitions to music beats', emotion: 'Focused' },
+        { stage: 'Effects & Color', action: 'Applies subtle transitions & cohesive visual tone', emotion: 'Refined' },
+        { stage: 'Final Export', action: 'Reviews rhythm, flow, and presentation quality', emotion: 'Proud' },
       ],
       informationArchitecture: [
-        'Explore / Event Discovery Feed',
-        'Event Detail & Venue Info',
-        'Artist Profile & Lineup',
-        'Ticket Tier Selection & Checkout',
-        'My Tickets',
+        'Opening Hook Frame',
+        'Rhythmic Transition Sequence',
+        'Music-Synchronized Visual Highlights',
+        'Closing Frame & Mood Resolution',
       ],
-      userFlow: ['Browse Events', 'Open Event / Artist', 'Select Ticket Tier', 'Confirm Booking', 'View Digital Pass'],
+      userFlow: ['Import Clips', 'Trim & Pace to Beat', 'Add Transitions & Effects', 'Sync Music', 'Export Edit'],
       wireframesNote:
-        '[Editable Placeholder: Insert mobile wireframe flows for discovery, artist view, and ticket checkout.]',
+        '[Editable Placeholder: Add storyboard notes or timeline breakdown screenshots from CapCut here.]',
       highFidelityNote:
-        '[Editable Placeholder: Add high-fidelity mobile screens showcasing event cards, artist pages, and ticket pass UI.]',
+        'Preview the Coffee-Themed Video Edit and additional CapCut samples directly in the Creative Media Video Showcase on the home page.',
       prototypingNote:
-        'Clickable mobile prototype connecting event browsing, artist exploration, and ticket booking confirmation.',
+        'Iterative timeline editing in CapCut testing transition timing and audio synchronization.',
       testingAndImprovements:
-        '[Editable Placeholder: Add usability feedback on ticket tier clarity and navigation tabs.]',
+        'Refined cut timing and transition pacing across playback reviews to keep the coffee-themed edit smooth and engaging.',
       keyLearnings: [
-        'Keeping event essentials (date, venue, starting price) scannable on cards speeds up browsing.',
-        'Fewer steps between artist discovery and ticket selection improves booking clarity.',
+        'Music synchronization and subtle pacing often matter more than heavy effects.',
+        'Video editing strengthens visual storytelling instincts that carry over into UI/UX motion design.',
       ],
     },
   },
